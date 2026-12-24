@@ -1,5 +1,7 @@
 # Rivet Rumble
 
+**Play it: https://attila8080.github.io/rivet-rumble/**
+
 Build a fighting mech, send it into the arena, and spend the winnings on better parts. Your mech fights on its own, and you get a few orders per fight.
 
 It runs in a browser on phones and computers, installs to the Home Screen, and works offline.
